@@ -1,12 +1,12 @@
 # Fire-Prediction-Model
 This model works to predict the occurence of forest fires in California which are a roaring menace during summer times.
 
-🔥** Wildfire Prediction Model**
+🔥 Wildfire Prediction Model
 📌 Overview
 
 This project focuses on building a machine learning model to predict the likelihood of wildfire events using environmental data. The aim is to support early detection and enable data driven decision making in environmental management.
 
-🎯** Objectives**
+🎯 Objectives
 Perform exploratory data analysis to understand wildfire patterns
 Clean and preprocess the dataset for modeling
 Address class imbalance in the target variable
@@ -14,7 +14,7 @@ Train a robust machine learning model
 Evaluate model performance using appropriate metrics
 Generate predictions for unseen data
 
-**🧠 Approach**
+🧠 Approach
 1. Data Exploration
 Inspected dataset structure and summary statistics
 Visualized feature distributions and relationships
@@ -27,7 +27,7 @@ Ensured consistency between training and test datasets
 
 Wildfire events are relatively rare. To address this, class weighting was applied to improve model sensitivity to minority cases.
 
-**🤖 Model**
+🤖 Model
 Algorithm Used
 XGBoost Classifier
 Why XGBoost?
@@ -35,7 +35,7 @@ Handles structured data effectively
 Captures complex patterns
 Performs well with imbalanced datasets
 
-**🔁 Model Evaluation**
+🔁 Model Evaluation
 Used Stratified K Fold Cross Validation (5 folds)
 Evaluation metric: ROC AUC Score
 Ensured balanced performance across classes
