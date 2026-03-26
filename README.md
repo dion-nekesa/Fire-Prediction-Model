@@ -52,7 +52,7 @@ Produced reliable probability based predictions
 
 **⚙️ Installation & Setu**p
 Clone the repository:
-git clone https://github.com/your-username/wildfire-prediction.git
+git clone https://github.com/dion-nekesa/Fire-Prediction-Model
 Navigate into the project folder:
 cd wildfire-prediction
 Install dependencies:
@@ -60,25 +60,25 @@ pip install -r requirements.txt
 Run the notebook:
 jupyter notebook
 
-**🚀 Usage**
+🚀 Usage
 Open the notebook wids_fire_model.ipynb
 Run all cells to:
 Perform analysis
 Train the model
 Generate predictions
 
-**💡 Key Insights**
+💡 Key Insights
 Class imbalance significantly impacts model performance
 Feature relationships provide useful signals for prediction
 Gradient boosting models perform well for this task
 Proper preprocessing is critical for accurate results
 
-**🔮 Future Improvements**
+🔮 Future Improvements
 Hyperparameter tuning for improved performance
 Feature engineering for temporal and environmental factors
 Integration of external datasets such as weather data
 Testing alternative models like LightGBM
 
-**🤝 Acknowledgements**
+🤝 Acknowledgements
 
 This project was completed as part of a data science short course project at Moringa School.
